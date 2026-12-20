@@ -1,0 +1,18 @@
+{
+  "name": "case-novo-ambiente",
+  "version": "1.0.0",
+  "description": "Protótipo de leitura de tabela de preços em PDF com validação e fila de revisão humana",
+  "scripts": {
+    "extract": "node src/extract.mjs Case_IA_Tabela_de_Precos_Exemplo.pdf output/precos-extraidos.xlsx"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@napi-rs/canvas": "^1.2.1",
+    "exceljs": "^4.4.0",
+    "pdfjs-dist": "^6.5.438",
+    "tesseract.js": "^7.0.0"
+  },
+  "type": "module"
+}
