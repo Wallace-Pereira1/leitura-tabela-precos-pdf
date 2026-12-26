@@ -1,6 +1,6 @@
 # Leitura de tabela de preços em PDF
 
-Protótipo do case prático para a vaga de Analista de IA e Automação de Processos da Novo Ambiente.
+Protótipo de automação para ler tabelas de preços de fornecedores em PDF e gerar uma planilha padronizada, com revisão humana das exceções.
 
 O protótipo lê o PDF de exemplo, uma tabela de preços fictícia de 5 páginas, e gera uma planilha padronizada com produto, código, variação, medidas, preço, página de origem, origem da leitura, confiança, status e observação.
 
@@ -58,4 +58,4 @@ A leitura é em camadas, porque fornecedor real não manda um formato só:
 
 ## Ferramentas usadas
 
-Node.js, `pdfjs-dist` para leitura posicional do PDF, `tesseract.js` para OCR em português, `@napi-rs/canvas` para renderizar a página escaneada e `exceljs` para gerar a planilha. O protótipo foi montado com apoio de assistente de IA, como o enunciado permite, e revisado linha a linha contra o PDF de exemplo.
+Node.js, `pdfjs-dist` para leitura posicional do PDF, `tesseract.js` para OCR em português, `@napi-rs/canvas` para renderizar a página escaneada e `exceljs` para gerar a planilha. O protótipo foi montado com apoio de assistente de IA, e revisado linha a linha contra o PDF de exemplo.
